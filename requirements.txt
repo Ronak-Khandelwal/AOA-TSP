@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+networkx
+matplotlib
+streamlit
+requests
+python-multipart

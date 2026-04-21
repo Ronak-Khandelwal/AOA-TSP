@@ -1,0 +1,16 @@
+{
+  "nodes": [
+    {"id": "R", "label": "Restaurant", "type": "restaurant"},
+    {"id": "C1", "label": "ronak", "type": "customer"},
+    {"id": "C2", "label": "sambhava", "type": "customer"},
+    {"id": "C3", "label": "sagar", "type": "customer"}
+  ],
+  "edges": [
+    {"source": "R", "target": "C1", "weight": 4},
+    {"source": "R", "target": "C2", "weight": 2},
+    {"source": "R", "target": "C3", "weight": 7},
+    {"source": "C1", "target": "C2", "weight": 5},
+    {"source": "C1", "target": "C3", "weight": 8},
+    {"source": "C2", "target": "C3", "weight": 1}
+  ]
+}
